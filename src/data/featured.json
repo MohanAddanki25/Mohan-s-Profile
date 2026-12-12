@@ -1,0 +1,61 @@
+[
+  {
+    "name": "Biodiversity_Project",
+    "title": "Habitat Fragmentation Analysis",
+    "category": "Machine Learning",
+    "problem": "How does land cover change across fragmented habitats?",
+    "solution": "I used U-Net to segment drone imagery, combined the results with GIS data, and built a Streamlit dashboard to explore habitat fragmentation.",
+    "stack": [
+      "U-Net",
+      "GIS",
+      "Drone imagery",
+      "Streamlit"
+    ],
+    "art": "terrain",
+    "screenshot": ""
+  },
+  {
+    "name": "Musicstream",
+    "title": "Web-Based Music Streaming Platform",
+    "category": "Web Development",
+    "problem": "Music discovery and playback need to work together across screen sizes.",
+    "solution": "I built a responsive music player using the iTunes API for music discovery and track previews.",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "iTunes API"
+    ],
+    "art": "sound",
+    "screenshot": ""
+  },
+  {
+    "name": "AgenticPM",
+    "title": "AgenticPM",
+    "category": "Artificial Intelligence",
+    "problem": "Project managers need to see when a blocked task puts downstream deadlines at risk.",
+    "solution": "LangGraph agents review dependencies and risk signals. A grounded assistant helps users query project knowledge.",
+    "stack": [
+      "LangGraph",
+      "FastAPI",
+      "React",
+      "MongoDB"
+    ],
+    "art": "network",
+    "screenshot": ""
+  },
+  {
+    "name": "Codeex",
+    "title": "CodeX 2.0",
+    "category": "Full-Stack Applications",
+    "problem": "Switching tools makes it hard to compare program output across languages.",
+    "solution": "A browser IDE combines Monaco Editor, Judge0 execution and a test-case manager for five languages.",
+    "stack": [
+      "Monaco Editor",
+      "Judge0",
+      "FastAPI"
+    ],
+    "art": "code",
+    "screenshot": ""
+  }
+]

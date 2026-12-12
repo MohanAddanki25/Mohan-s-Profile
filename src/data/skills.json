@@ -1,0 +1,41 @@
+{
+  "Languages": [
+    "Python",
+    "Java",
+    "C",
+    "SQL",
+    "JavaScript",
+    "R"
+  ],
+  "AI & data": [
+    "LangGraph",
+    "RAG",
+    "Computer vision",
+    "TensorFlow",
+    "Streamlit",
+    "Machine learning"
+  ],
+  "Web & storage": [
+    "HTML",
+    "CSS",
+    "React",
+    "FastAPI",
+    "MongoDB",
+    "MySQL"
+  ],
+  "Tools": [
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Android Studio",
+    "Google Colab",
+    "Kaggle"
+  ],
+  "Core subjects": [
+    "Data Structures",
+    "Algorithms",
+    "Object-Oriented Programming",
+    "DBMS",
+    "Operating Systems"
+  ]
+}
